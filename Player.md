@@ -3,5 +3,5 @@
 
 * Some of which are Play(), Pause(), SetVolume(), GetVolume(), Next(), Previous(). 
 
-* There is also ```c# SetTrack(track)``` and ```c# SetPlaylist(playlist)``` which overwrites the current track or playlist and replaces it with the new one.
+* There is also ```c# SetTrack(track) ``` and ```c# SetPlaylist(playlist) ``` which overwrites the current track or playlist and replaces it with the new one.
 
