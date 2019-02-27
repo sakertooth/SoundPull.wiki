@@ -1,3 +1,4 @@
+# Getting Started
 * To get started, you want to make a new instance of a SoundPullSession with the parameters being the client id of your application.
 
 ```c#
