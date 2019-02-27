@@ -1,4 +1,4 @@
-# Users
+# Basics
 * To retrieve users cannot get any simpler.
 
 ```c#
