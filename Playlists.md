@@ -1,5 +1,5 @@
 # Basics
-* In SoundPull, you can also retrieve playlists and get all the tracks in them. 
+* In SoundPull, you can retrieve playlists and get all the tracks in them. 
 
 ```c#
 SoundCloudPlaylist playlist = s.GetPlaylist("playlist", "christmas-2018");
