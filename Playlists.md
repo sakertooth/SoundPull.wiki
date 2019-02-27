@@ -1,4 +1,4 @@
-# Playlists
+# Basics
 * In SoundPull, you can also retrieve playlists and get all the tracks in them. 
 
 ```c#
