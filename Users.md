@@ -1,3 +1,4 @@
+# Users
 * To retrieve users cannot get any simpler.
 
 ```c#
