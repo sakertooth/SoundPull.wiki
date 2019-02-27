@@ -6,4 +6,4 @@ SoundCloudPlaylist playlist = s.GetPlaylist("playlist", "christmas-2018");
 Console.WriteLine(playlist.tracks[0].title); //gets the first track in the playlist and prints out its title.
 ```
 ## Notice
-* Please note that when pulling playlists (usually >100), it can cause issues, most commonly a 500 internal server error.
+* Please note that when pulling large playlists (usually >100), it can cause issues, most commonly a 500 internal server error.
